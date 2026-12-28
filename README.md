@@ -20,3 +20,5 @@ A Prepare Sheet Row node maps data from earlier nodes into sheet columns. It com
 Error handling and debugging
 
 The AI Agent has an error output. If the AI fails or returns invalid data, a fallback node marks the lead "Needs manual review", so it is still saved rather than lost. During testing I used each node's input and output panels to trace data between steps. I fixed issues such as expressions pointing to nodes that had not run on that path, and sheet headers that did not match the column mapping.
+
+link to the google sheet https://docs.google.com/spreadsheets/d/1hVOAbD-T2GEVxZ0qs3OMdJdWm6itu9rrRgVBkAPKBHM/edit?usp=sharing
