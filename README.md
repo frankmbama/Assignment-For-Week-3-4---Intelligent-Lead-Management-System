@@ -5,7 +5,7 @@ Leads arrive through a Webhook (from the website form) or a Manual Trigger that 
 
 An IF node checks that each lead has a name, an email or phone number, a budget above zero and an enquiry message. Leads that fail go to a separate branch (bonus). There, a node records exactly which fields are missing and saves the lead to an "Incomplete Leads" sheet for follow up, so it never enters the main pipeline.
 
-Complete leads go to a Switch node that routes them by budget:
+Successful leads go to a Switch node that routes them by budget:
 
 below ₦20 million: Low
 ₦20 million to ₦50 million: Medium
